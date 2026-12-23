@@ -15,12 +15,12 @@
 
 ## 按目录下载（稀疏克隆）
 
-如果只需要某门课的资料，可以用 Git 稀疏克隆按目录下载。下面以 `算法分析设计` 为例。
+如果只需要某门课的资料，可以用 Git 稀疏克隆按目录下载。下面以 `03-算法分析设计` 为例。
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/GetLearned/05-sicau-Sophomore-fall-exam.git
 cd 05-sicau-Sophomore-fall-exam
-git sparse-checkout set "算法分析设计"
+git sparse-checkout set "03-算法分析设计"
 ```
 
 把 `set` 后的路径换成需要的目录，路径从仓库根目录算起。一次选择多个目录时，给每个路径加上引号，并用空格隔开。要保留已选目录并追加其他目录，可以用 `git sparse-checkout add "另一个目录"`。
